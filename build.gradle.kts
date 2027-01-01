@@ -18,7 +18,7 @@ version = scmVersion.version
 repositories { mavenCentral() }
 
 dependencies {
-  compileOnly(platform("org.eclipse.microprofile:microprofile:7.1"))
+  compileOnly(platform("org.eclipse.microprofile:microprofile:7.2"))
   compileOnly("org.eclipse.microprofile.rest.client:microprofile-rest-client-api")
   compileOnly("jakarta.json:jakarta.json-api:2.1.3")
   compileOnly("jakarta.json.bind:jakarta.json.bind-api:3.0.2")
